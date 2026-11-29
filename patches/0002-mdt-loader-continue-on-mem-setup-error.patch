@@ -1,0 +1,14 @@
+--- a/drivers/soc/qcom/mdt_loader.c
++++ b/drivers/soc/qcom/mdt_loader.c
+@@ -283,9 +283,8 @@
+ 	if (relocate) {
+ 		ret = qcom_pas_mem_setup(pas_id, mem_phys, max_addr - min_addr);
+ 		if (ret) {
+-			/* Unable to set up relocation */
+-			dev_err(dev, "error %d setting up firmware %s\n", ret, fw_name);
+-			goto out;
++			dev_warn(dev, "mem_setup error %d for %s, continuing\n", ret, fw_name);
++			ret = 0;
+ 		}
+ 	}
+ 

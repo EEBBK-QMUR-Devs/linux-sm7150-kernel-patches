@@ -1,0 +1,112 @@
+--- a/dts/01-stock-original.dts
++++ b/dts/05-mapfix.dts
+@@ -732,65 +732,65 @@
+ 		};
+ 
+ 		memory@8b000000 {
+-			reg = <0x00 0x8b000000 0x00 0x9800000>;
++			reg = <0x00 0x8b000000 0x00 0x3400000>;
+ 			no-map;
+ 			phandle = <0x7b>;
+ 		};
+ 
+-		memory@94800000 {
+-			reg = <0x00 0x94800000 0x00 0x500000>;
++		memory@93400000 {
++			reg = <0x00 0x93400000 0x00 0x500000>;
+ 			no-map;
+ 			phandle = <0x99>;
+ 		};
+ 
+-		memory@94d00000 {
+-			reg = <0x00 0x94d00000 0x00 0x1e00000>;
++		memory@93900000 {
++			reg = <0x00 0x93900000 0x00 0x1e00000>;
+ 			no-map;
+ 			phandle = <0x78>;
+ 		};
+ 
+-		memory@96b00000 {
+-			reg = <0x00 0x96b00000 0x00 0x2200000>;
++		memory@95700000 {
++			reg = <0x00 0x95700000 0x00 0x1e00000>;
+ 			no-map;
+ 			phandle = <0x75>;
+ 		};
+ 
+-		memory@98d00000 {
+-			reg = <0x00 0x98d00000 0x00 0x200000>;
++		memory@97500000 {
++			reg = <0x00 0x97500000 0x00 0x180000>;
+ 			no-map;
+ 			phandle = <0xb4>;
+ 		};
+ 
+-		memory@98f00000 {
+-			reg = <0x00 0x98f00000 0x00 0x80000>;
++		memory@97680000 {
++			reg = <0x00 0x97680000 0x00 0x80000>;
+ 			no-map;
+ 		};
+ 
+-		memory@98f80000 {
+-			reg = <0x00 0x98f80000 0x00 0x10000>;
++		memory@97700000 {
++			reg = <0x00 0x97700000 0x00 0x10000>;
+ 			no-map;
+ 			phandle = <0x72>;
+ 		};
+ 
+-		memory@98f90000 {
+-			reg = <0x00 0x98f90000 0x00 0x5000>;
++		memory@97710000 {
++			reg = <0x00 0x97710000 0x00 0x5000>;
+ 			no-map;
+ 		};
+ 
+-		memory@98f95000 {
+-			reg = <0x00 0x98f95000 0x00 0x2000>;
++		memory@97715000 {
++			reg = <0x00 0x97715000 0x00 0x2000>;
+ 			no-map;
+ 			phandle = <0x81>;
+ 		};
+ 
+ 		cont-splash@9c000000 {
+-			reg = <0x00 0x9c000000 0x00 0xd48000>;
++			reg = <0x00 0x9c000000 0x00 0x1700000>;
+ 			no-map;
+ 		};
+ 
+-		ramoops@a481f000 {
++		ramoops@a2100000 {
+ 			compatible = "ramoops";
+-			reg = <0x00 0xa481f000 0x00 0x400000>;
++			reg = <0x00 0xa2100000 0x00 0x80000>;
+ 			record-size = <0x40000>;
+ 			pmsg-size = <0x200000>;
+ 			console-size = <0x100000>;
+@@ -2085,13 +2085,12 @@
+ 			clocks = <0x32 0x00>;
+ 			clock-names = "xo";
+ 			power-domains = <0x36 0x04 0x36 0x05>;
+-			power-domain-names = "lcx", "lmx";
+ 			memory-region = <0x75>;
+ 			qcom,qmp = <0x70>;
+ 			qcom,smem-states = <0x76 0x00>;
+ 			qcom,smem-state-names = "stop";
+ 			status = "okay";
+-			firmware-name = "qcom/sm7150/eebbk/h1300/adsp.mbn";
++			firmware-name = "qcom/sm7150/eebbk/h1300/adsp.mdt";
+ 
+ 			glink-edge {
+ 				interrupts = <0x00 0xaa 0x01>;
+@@ -2300,7 +2299,7 @@
+ 			qcom,smem-states = <0x7c 0x00>;
+ 			qcom,smem-state-names = "stop";
+ 			status = "okay";
+-			firmware-name = "qcom/sm7150/eebbk/h1300/modem.mbn";
++			firmware-name = "qcom/sm7150/eebbk/h1300/modem.mdt";
+ 
+ 			glink-edge {
+ 				interrupts = <0x00 0x1c1 0x01>;
